@@ -1,0 +1,7 @@
+# local / OS noise
+Thumbs.db
+.DS_Store
+*.log
+node_modules/
+.tools/
+.edge-profile*/
