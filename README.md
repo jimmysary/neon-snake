@@ -6,7 +6,8 @@
 
 `单文件 HTML` · `Canvas 2D` · `24×24 网格` · `键盘 + 触屏` · `治愈夜曲` · `微信可玩` · `离线可玩`
 
-**想在手机微信里玩？** 先看 [手机微信打开](#手机微信打开)，或直接打开 [微信打开说明.md](微信打开说明.md) 按 HTTPS 部署步骤操作。
+> **在线试玩（已部署 GitHub Pages）**：<https://jimmysary.github.io/neon-snake/>  
+> 直接把链接发到微信聊天里点开即可；GitHub 仓库：<https://github.com/jimmysary/neon-snake>。如需自行重新部署，见 [手机微信打开](#手机微信打开) 与 [微信打开说明.md](微信打开说明.md)。
 
 ## 目录
 
